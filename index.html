@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KUROVAULT TCG - Official Web Site</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <span>TOKYO, JAPAN - OFFICIAL POKEMON TCG STORE</span>
+  <span>tcgkurovault@gmail.com | +1 (908) 840-1576</span>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">KURO<span>VAULT</span><small>TCG</small></div>
+  <ul class="nav" id="nav">
+    <li><a href="#home" class="active">HOME</a></li>
+    <li><a href="#news">NEWS</a></li>
+    <li><a href="#cardlist">CARD LIST</a></li>
+    <!-- <li><a href="#products">PRODUCTS</a></li> -->
+    <li><a href="#events">EVENTS</a></li>
+    <!-- <li><a href="#howto">HOW TO PLAY</a></li> -->
+  </ul>
+  <div class="header-icons">
+    <i class="fas fa-search" onclick="toggleSearch()"></i>
+    <div class="cart" onclick="openCart()"><i class="fas fa-shopping-cart"></i><span id="cart-number">0</span></div>
+  </div>
+  <div class="menu-btn" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+</header>
+
+<div class="search-bar" id="search-bar">
+  <input type="text" id="search-input" placeholder="Search card name..." onkeyup="searchCard()">
+</div>
+
+<!-- HERO - LIKE ONE PIECE -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="hero-tag">A WORLD OF RARE AND ADVENTURE AWAIT.</p>
+    <h1>KUROVAULT<br><span>POKEMON TCG</span></h1>
+    <p>Create your very own collection with all of your favorite Pokemon from Tokyo to the world.</p>
+    <a href="#products" class="btn-red">BEGIN YOUR ADVENTURE</a>
+  </div>
+  <div class="hero-cards">
+    <img src="30ani.jpg" class="card1">
+    <img src="30an.jpg" class="card2">
+    <img src="asse.jpg" class="card3">
+    <img src="box.jpg" class="card3">
+  </div>
+</section>
+
+<!-- NEWS - LIKE ONE PIECE -->
+<section class="news" id="news">
+  <div class="section-head"><h2>NEWS</h2><a href="#">View All</a></div>
+  <div class="news-grid">
+    <div class="news-card"><span class="date">NOV 20, 2026</span><span class="cat">CARDS</span><h3>Card list for PRISMATIC EVOLUTIONS has been announced.</h3></div>
+    <div class="news-card"><span class="date">NOV 18, 2026</span><span class="cat">PRODUCTS</span><h3>New Sealed Booster Box - 151 UPC restocked.</h3></div>
+    <!-- <div class="news-card"><span class="date">NOV 15, 2026</span><span class="cat">EVENTS</span><h3>Tokyo TCG Championship 2026-27 registration open.</h3></div>
+    <div class="news-card"><span class="date">NOV 10, 2026</span><span class="cat">CARDS</span><h3>Charizard Base Set PSA 10 price updated.</h3></div> -->
+  </div>
+</section>
+
+<!-- PRODUCTS - 3 BIG CATEGORIES LIKE ONE PIECE
+<section class="products" id="products">
+  <div class="section-head"><h2>PRODUCTS</h2></div>
+  <p class="section-sub">WHAT YOU WANT</p>
+  <div class="product-cats">
+    <div class="cat-card">
+      <img src="30ani.jpg">
+      <div><h3>30th ani etb</h3><p>Ready to collect! 30 anivesary etb  and more.</p><p class="price">$120.00</p><a href="#cardlist">View Singles</a><br><button onclick="addToCart('Charizard',450)">ADD TO CART</button></div>
+    </div>
+    <div class="cat-card">
+      <img src="op18.jpg">
+      <div><h3>OP-18 THE DOMINANCE OF GOD</h3><p>The 18th Booster Pack features water seven and the Holy knights of God!<br>Add powerful Booster Pack to your collection.</p><p class="price">$200.00</p><a href="#cardlist">View CARD</a><br><button onclick="addToCart('Charizard',450)">ADD TO CART</button></div>
+    </div>
+    <div class="cat-card">
+      <img src="op17.jpg">
+      <div><h3>OP-17 BOX</h3><p>Add powerful new cards to your collection.</p><p class="price">$200.00</p><a href="#cardlist">View Graded</a><br><button onclick="addToCart('Charizard',450)">ADD TO CART</button></div>
+    </div>
+    <div class="cat-card">
+      <img src="image4.jpg">
+      <div><h3>OP-17 BUNDLE<br>THE WORLD'S STRONGEST WARRIORS</h3><p><b>The ONE PIECE Card Game is finally celebrating its 4th anniversary</b><br>Onward to Elbaph..!</p><p class="price">$100.00</p><a href="#cardlist">View Graded</a><br><button onclick="addToCart('Charizard',450)">ADD TO CART</button></div>
+    </div>
+    <div class="cat-card">
+      <img src="ebo5.jpg">
+      <div><h3>EBO-5 DISPLAY</h3><p>Dont Forget to add them to your collection.</p><p class="price">$200.00</p><a href="#cardlist">View Graded</a><br><button onclick="addToCart('Charizard',450)">ADD TO CART</button></div>
+    </div>
+    <div class="cat-card">
+      <img src="image6.jpg">
+      <div><h3>EDO-5 BOX<br>ONE PIECE Heroiness<br>The Second Extra Booster featuring Heroines!</h3><p>Strengthen your decky by collection a dazzling set of characters.</p><p class="price">$190.00</p><a href="#cardlist">View Graded</a><br><button onclick="addToCart('Charizard',450)">ADD TO CART</button></div>
+    </div>
+    <div class="cat-card">
+      <img src="op13.jpg">
+      <div><h3>OP13 BOOSTER BOX</h3><p>SUITABLE BOXES.</p><p class="price">$320.00</p><a href="#cardlist">View Graded</a><br><button onclick="addToCart('Charizard',450)">ADD TO CART</button></div>
+    </div>
+    <div class="cat-card">
+      <img src="img5.jpg">
+      <div><h3>OP13 BOOSTER BUNDLE</h3><p>SUITABLE BUNDELS.</p><p class="price">$250.00</p><a href="#cardlist">View Graded</a><br><button onclick="addToCart('Charizard',450)">ADD TO CART</button></div>
+    </div>
+    <div class="cat-card">
+      <img src="op10.jpg">
+      <div><h3>OP-10 BOOSTER BOX</h3><p>SUITABLE BOX.</p><p class="price">$200.00</p><a href="#cardlist">View Graded</a><br><button onclick="addToCart('Charizard',450)">ADD TO CART</button></div>
+    </div>
+    <div class="cat-card">
+      <img src="box.jpg">
+      <div><h3>30th ANIVESARY BOOSTER BOX</h3><p>SUITABLE BOX.</p><p class="price">$140.00</p><a href="#cardlist">View Graded</a><br><button onclick="addToCart('Charizard',450)">ADD TO CART</button></div>
+    </div>
+  </div>
+</section> -->
+
+ CARD LIST - FILTER LIKE ONE PIECE
+<section class="cardlist" id="cardlist">
+  <div class="section-head"><h2>CARD LIST</h2><span>NEW ARRIVAL</span></div>
+  
+  <!-- <div class="filters">
+    <select id="filter-set" onchange="filterCards()"><option value="all">All Sets</option><option value="Base Set">Base Set</option><option value="Evolving Skies">Evolving Skies</option><option value="151">151</option><option value="Promo">Promo</option></select>
+    <select id="filter-rarity" onchange="filterCards()"><option value="all">All Rarity</option><option>Holo Rare</option><option>Ultra Rare</option><option>Alt Art</option><option>Secret Rare</option></select>
+    <select id="filter-price" onchange="filterCards()"><option value="all">All Price</option><option value="low">Under $100</option><option value="mid">$100 - $400</option><option value="high">$400+</option></select>
+  </div> -->
+
+  <div class="product-grid" id="product-grid">
+    <div class="product-card" data-set="Base Set" data-rarity="Holo Rare" data-price="120">
+      <img src="30ani.jpg"><span class="rarity">Sealed</span>
+      <h3>30th anti etb</h3><p class="price">$120.00</p>
+      <button onclick="addToCart('30th anti etb',120)">ADD TO CART</button>
+    </div>
+    <div class="product-card" data-set="Promo" data-rarity="Ultra Rare" data-price="200">
+      <img src="op18.jpg"><span class="rarity">Sealed</span>
+      <h3>OP-18 THE DOMAINANCE OF GOD</h3><p class="price">$200.00</p>
+      <button onclick="addToCart('OP-18 THE DOMAINANCE OF GOD',200)">ADD TO CART</button>
+    </div>
+    <div class="product-card" data-set="Evolvin skill" data-rarity="Alt Art" data-price="200">
+      <img src="op17.jpg"><span class="rarity">Sealed</span>
+      <h3>OP-17 BOX</h3><p class="price">$200.00</p>
+      <button onclick="addToCart('OP-17 BOX',200)">ADD TO CART</button>
+    </div>
+    <div class="product-card" data-set="Evolving Skies" data-rarity="Secret Rare" data-price="100">
+      <img src="image4.jpg"><span class="rarity">Sealed</span>
+      <h3>OP-17 BUNDLE THE WORLD'S STRONGEST WARRIOR</h3><p class="price">$100.00</p>
+      <button onclick="addToCart('OP-17 BUNDLE',100)">ADD TO CART</button>
+    </div>
+    <div class="product-card" data-set="151" data-rarity="Holo Rare" data-price="200">
+      <img src="ebo5.jpg"><span class="rarity">Sealed</span>
+      <h3>EB-05 DISPLAY</h3><p class="price">$200.00</p>
+      <button onclick="addToCart('EB-05 DISPLAY',200)">ADD TO CART</button>
+    </div>
+    <div class="product-card" data-set="Base Set" data-rarity="Holo Rare" data-price="85">
+      <img src="image6.jpg"><span class="rarity">Sealed</span>
+      <h3>EB-05 BOX</h3><p class="price">$190.00</p>
+      <button onclick="addToCart('EB-05 BOX',190)">ADD TO CART</button>
+    </div>
+    <div class="product-card" data-set="Promo" data-rarity="Ultra Rare" data-price="320">
+      <img src="op13.jpg"><span class="rarity">Sealed</span>
+      <h3>OP-13 BOOSTER BOX</h3><p class="price">$320.00</p>
+      <button onclick="addToCart('OP-13 BOOSTER BOX',320)">ADD TO CART</button>
+    </div>
+    <div class="product-card" data-set="151" data-rarity="Secret Rare" data-price="250">
+      <img src="img5.jpg"><span class="rarity">Sealed</span>
+      <h3>OP-13 BOOSTER BUNDLE</h3><p class="price">$250.00</p>
+      <button onclick="addToCart('OP-13 BOOSTER BUNDLE',250)">ADD TO CART</button>
+    </div>
+    <div class="product-card" data-set="151" data-rarity="Secret Rare" data-price="200">
+      <img src="op10.jpg"><span class="rarity">Sealed</span>
+      <h3>OP-10 BOOSTER BOX</h3><p class="price">$200.00</p>
+      <button onclick="addToCart('OP-10 BOOSTER BOX',200)">ADD TO CART</button>
+    </div>
+    <div class="product-card" data-set="151" data-rarity="Secret Rare" data-price="140">
+      <img src="box.jpg"><span class="rarity">Sealed</span>
+      <h3>30th ANIVESARY BOOSTER BOX</h3><p class="price">$140.00</p>
+      <button onclick="addToCart('30th ANIVESARY BOOSTER BOX',140)">ADD TO CART</button>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="events" id="events">
+  <div class="section-head"><h2>EVENTS</h2></div>
+  <div class="event-grid">
+    <div class="event-card"><img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=500"><h3>PICKUP EVENT</h3><p>Tokyo Meet-up Event - Dec 2026</p><a href="#contact">Register</a></div>
+    <div class="event-card"><img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500"><h3>CHAMPIONSHIP</h3><p>KUROVAULT Championship 26-27</p><a href="#contact">Register</a></div>
+    <div class="event-card"><img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=500"><h3>SHOP TOURNAMENT</h3><p>Weekly TCG Tournament - Every Saturday</p><a href="#contact">Join</a></div>
+  </div>
+</section>
+
+<!-- HOW TO PLAY
+<section class="howto" id="howto">
+  <div class="section-head"><h2>HOW TO PLAY</h2></div>
+  <div class="howto-grid">
+    <div><i class="fas fa-book-open"></i><h3>Quick Beginner's Guide</h3><p>Learn the basics of battle step by step!</p></div>
+    <div><i class="fas fa-layer-group"></i><h3>Recommended Decks</h3><p>Learn deckbuilding and master strategies!</p></div>
+    <div><i class="fas fa-mobile-screen"></i><h3>Teaching App</h3><p>Master the rules in a tutorial battle!</p></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="section-head"><h2>CONTACT</h2></div>
+  <div class="contact-grid">
+    <div>
+      <p><i class="fas fa-location-dot"></i> Tokyo, Japan</p>
+      <p><i class="fas fa-phone"></i> +1 (908) 840-1576</p>
+      <p><i class="fas fa-envelope"></i> tcgkurovault@gmail.com</p>
+    </div>
+    <form id="order-form">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="text" id="phone" placeholder="Phone" required>
+      <input type="text" id="product" placeholder="Card you want" required>
+      <textarea id="address" placeholder="Delivery Address" required></textarea>
+      <textarea id="address" placeholder="Email" required></textarea>
+      <button class="btn-red">SEND VIA WHATSAPP</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-logo">KUROVAULT TCG</div>
+  <p>tcgkurovault@gmail.com | +1 (908) 840-1576 | Tokyo, Japan</p>
+  <p>© 2026 KUROVAULT TCG. Experience it. This is the New Era of Card Games.</p>
+</footer>
+
+<div class="cart-modal" id="cart-modal">
+  <div class="cart-box">
+    <div class="cart-header"><h3>Your Cart</h3><i class="fas fa-times" onclick="closeCart()"></i></div>
+    <div id="cart-items"></div>
+    <div class="cart-total">Total: $<span id="cart-total">0</span></div>
+    <button class="btn-red" onclick="checkoutWhatsApp()">Checkout via WhatsApp</button>
+  </div>
+</div>
+
+<a href="https://wa.me/19088401576" class="whatsapp-float"><i class="fab fa-whatsapp"></i></a>
+<script src="script.js"></script>
+</body>
+</html>
